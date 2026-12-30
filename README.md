@@ -1,8 +1,10 @@
 # Pagina Noctis
 
-Pagina Noctis is a Windows desktop reader for language learners. Keep a sentence from a book or a video, check its meaning and practise it later without retyping the original.
+Pagina Noctis is a Windows and Linux desktop reader for language learners. Keep a sentence from a book or a video, check its meaning and practise it later without retyping the original.
 
 ## Getting started
+
+For the portable **Linux x64** build, see [Linux setup, privacy and limitations](LINUX.md). Run `bash build-linux.sh` to build it from source.
 
 1. Save `PaginaNoctis.exe` in a permanent folder on Windows 10 or 11 x64. Close any running copy before opening it. The first launch normally downloads the Electron runtime.
 2. In **Library**, use **+** to add a book. To revisit a folder, add it in **Settings**. The sample book gives you a place to try the reader.
@@ -22,7 +24,7 @@ Get-FileHash .\PaginaNoctis.exe -Algorithm SHA256
 - **Translation uses external services.** Selected text and recognized subtitles are sent to Google Translate when translating. For short subtitles with an explicit source language, MyMemory may receive the text if the primary request fails. Online dictionary lookups also send the requested text to a provider. Avoid using these features with confidential text.
 - The first launch may download Electron. English OCR is bundled. Other recognition packs and the optional Latin model may require a download. The reader uses a local service bound to the loopback interface.
 
-## Build from a clean checkout
+## Windows build from a clean checkout
 
 Use the official Go 1.26.12 toolchain. The build targets Windows 10/11 x64. No previous application, downloaded Electron runtime, private profile, npm, Python, compiler for C, or signing certificate is needed to compile the EXE. The Go modules and static web dependencies are in the tree. All first-party JavaScript is included as source. Third-party fonts, trained OCR data, JS distributions and WebAssembly are shipped as runtime assets. Keep the vendor directories intact. The PDF worker and Tesseract WASM are stored as lossless gzip files. The Go asset server streams their original contents to the reader.
 
@@ -42,7 +44,7 @@ sha256sum dist/PaginaNoctis.exe
 
 Both scripts use local Go tools, disable dependency downloads, generate the Windows icon and version resource from source, then build with CGO disabled. Compare the output to the supplied checksum. Use the same Linux toolchain for the reference build. The scripts intentionally remove their generated .syso intermediate. Do not mix in old generated resources. Windows users with restricted PowerShell can run the Go commands from build.ps1 directly.
 
-## First launch
+## Windows first launch
 
 Run dist/PaginaNoctis.exe. The launcher installs Electron 45.8.2 once for the current Windows user. It verifies the official archive SHA-256 before extraction. It checks every runtime file against the embedded manifest on each launch. A mismatched tree triggers a fresh install in a different generation. The active pointer changes only after verification. A damaged old generation is left inactive. It does not depend on Microsoft Edge WebView2 or a browser extension. For offline installation, put the unopened [official Windows x64 archive](https://github.com/electron/electron/releases/download/v45.8.2/electron-v45.8.2-win32-x64.zip) beside the EXE with its original name. Its SHA-256 is `995589212d0daceb6e37e828dcc565765c343aba9bf2b7acbc4f912c8b1be3b3`.
 
@@ -79,7 +81,7 @@ Run `node --test tests/*.test.cjs` with Node 24. Run `python3 tools/verify-upstr
 
 With Go available in PATH run `go test -mod=vendor ./...` and `go vet -mod=vendor ./...`. On Windows these include a two-pass installation test in a temporary directory. The other tests exercise import, state persistence, focus checkpoints, revision conflicts, backup round trips, expired captions, invalid requests and origin checks. The optional tests/instance.py runs with Windows Python in a clean test profile: pass only the new EXE path. It creates a temporary window and mutex, and verifies restoration and dialog branding. Do not run that fixture with another reader open.
 
-For the optional Linux renderer test, run `go run . -data /path/to/empty-test-data` and keep its printed local session URL private. Set MUREKKEP_SESSION to that URL and MUREKKEP_PROFILE to a temporary absolute directory, then run `electron tests/smoke.cjs` with Electron 45.8.2 and an available display. This tests the real Go API and the Electron UI. Use only a temporary profile.
+For the optional Linux renderer test, run `go run -tags devserver . -data /path/to/empty-test-data` and keep its printed local session URL private. Set MUREKKEP_SESSION to that URL and MUREKKEP_PROFILE to a temporary absolute directory, then run `electron tests/smoke.cjs` with Electron 45.8.2 and an available display. This tests the real Go API and the Electron UI. Use only a temporary profile.
 
 ## Distribution
 

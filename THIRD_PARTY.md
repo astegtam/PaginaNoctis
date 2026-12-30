@@ -27,6 +27,6 @@ The consolidated license texts and copyright notices are in [web/assets/notices.
 | Go runtime, x/sys, x/image | BSD-style terms. See notices.txt and vendor/golang.org/x/*/LICENSE. |
 | zenity, goversioninfo, akavel/rsrc, makefat | The first three use MIT and makefat uses the Unlicense. See vendor/github.com/*/*/LICENSE* and vendor/modules.txt. |
 
-The vendored tree supports Windows and the Linux test server. Zenity's optional AppleScript generator and its JSMin source are deliberately omitted. Go module metadata still records upstream transitive references. Neither is used by this build. No generator for macOS is required.
+The vendored tree supports Windows and the Linux desktop client. Zenity's optional AppleScript generator and its JSMin source are deliberately omitted. Go module metadata still records upstream transitive references. Neither is used by this build. No generator for macOS is required.
 
 External translation providers, dictionary services, browser stores and language models have their own terms. Attribution accompanies dictionary-derived cards. Chromium manifest.key is the public extension identifier key. It is not a private key. No store signing credentials are included.
