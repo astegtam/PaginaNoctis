@@ -1,0 +1,7 @@
+{
+  "name": "pagina-noctis",
+  "productName": "Pagina Noctis",
+  "version": "15.1.4",
+  "main": "main.cjs",
+  "license": "MIT"
+}

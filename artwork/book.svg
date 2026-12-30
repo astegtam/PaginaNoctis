@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Pagina Noctis — open book at night</title>
+  <defs>
+    <linearGradient id="night" x2="0.35" y2="1">
+      <stop stop-color="#281c29"/>
+      <stop offset="1" stop-color="#100e17"/>
+    </linearGradient>
+    <linearGradient id="leaf" x2="0.95" y2="0.3">
+      <stop stop-color="#ff6866"/>
+      <stop offset="1" stop-color="#ee323f"/>
+    </linearGradient>
+    <linearGradient id="fold" x2="0.75" y2="1">
+      <stop stop-color="#ff5357"/>
+      <stop offset="1" stop-color="#bc1535"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="58" fill="url(#night)" stroke="#58303c" stroke-width="4"/>
+  <path fill="url(#leaf)" d="M37 68Q37 60 45 60Q91 60 121 84V184Q93 164 44 164Q37 164 37 157Z"/>
+  <path fill="url(#fold)" d="M135 84Q163 60 211 60Q219 60 219 68V157Q219 164 212 164Q165 164 135 184Z"/>
+  <path fill="#ff4954" d="M38 179Q93 179 128 201Q163 179 218 179V192Q166 192 134 214Q128 218 122 214Q90 192 38 192Z"/>
+  <path fill="#21131f" d="M178 57H198V121L188 111L178 121Z"/>
+</svg>

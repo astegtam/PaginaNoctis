@@ -1,0 +1,15 @@
+/dist/
+/test-library/
+*.exe
+*.syso
+*.zip
+*.log
+*.tmp
+.env*
+*.key
+*.pem
+*.pfx
+*.sqlite*
+*.pyc
+__pycache__/
+node_modules/

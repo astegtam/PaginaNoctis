@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en" data-theme="classic">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Pagina Noctis</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="book-fonts.css">
+<link rel="stylesheet" href="ui.css">
+<link rel="stylesheet" href="focus.css">
+<link rel="stylesheet" href="ghoul.css">
+</head>
+<body>
+<div id="app" aria-busy="true"><div class="boot">Pagina Noctis</div></div>
+<div id="toasts" aria-live="polite"></div>
+<div id="note-tooltip" role="tooltip" hidden></div>
+<div id="translation-tip" role="tooltip" hidden></div>
+<dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+<input id="backup-file" type="file" accept=".zip" hidden>
+<input id="upload" type="file" accept=".epub,.pdf,.txt,.cbz,.djvu,.djv" multiple hidden>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>

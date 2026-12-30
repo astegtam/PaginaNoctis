@@ -1,0 +1,36 @@
+{
+  "FixedFileInfo": {
+    "FileVersion": {
+      "Major": 15,
+      "Minor": 1,
+      "Patch": 4,
+      "Build": 0
+    },
+    "ProductVersion": {
+      "Major": 15,
+      "Minor": 1,
+      "Patch": 4,
+      "Build": 0
+    },
+    "FileFlagsMask": "3f",
+    "FileOS": "040004",
+    "FileType": "01",
+    "FileSubType": "00"
+  },
+  "StringFileInfo": {
+    "FileDescription": "Pagina Noctis",
+    "InternalName": "PaginaNoctis",
+    "OriginalFilename": "PaginaNoctis.exe",
+    "ProductName": "Pagina Noctis",
+    "FileVersion": "15.1.4.0",
+    "ProductVersion": "15.1.4.0",
+    "LegalCopyright": "2026 Pagina Noctis contributors. MIT."
+  },
+  "VarFileInfo": {
+    "Translation": {
+      "LangID": "0409",
+      "CharsetID": "04B0"
+    }
+  },
+  "IconPath": "desktop/PaginaNoctis.ico"
+}

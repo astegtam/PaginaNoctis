@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480">
+ <defs>
+ <radialGradient id="sky" cx="70%" cy="35%" r="62%"><stop stop-color="#903348"/><stop offset="1" stop-color="#1b131f"/></radialGradient>
+ <linearGradient id="haze" x2="0" y2="1"><stop stop-color="#170e19" stop-opacity="0"/><stop offset="1" stop-color="#100c13"/></linearGradient>
+ <pattern id="arches" width="54" height="120" patternUnits="userSpaceOnUse"><path d="M0 120V0H54V120H49V48Q49 22 27 9Q5 22 5 48V120Z" fill="#17101b"/></pattern>
+ </defs>
+ <path fill="url(#sky)" d="M0 0H1000V480H0Z"/>
+ <circle cx="706" cy="170" r="95" fill="#e0a38b"/>
+ <circle cx="730" cy="146" r="85" fill="#782b41"/>
+ <g fill="#e2bbad" opacity=".8"><path id="star" d="M524 89l3 13 9 2-9 2-3 13-3-13-9-2 9-2Z"/><use href="#star" x="347" y="-35"/><use href="#star" x="60" y="46"/></g>
+ <path fill="#3c182a" d="M0 284l235-81 120 30 88-38 59 32 19-44 20 57 74 9 22-109 13 105 13-24 19 52 68-32 58 3 21-105 20 104 151-50v287H0Z"/>
+ <path fill="#231322" d="M0 339l319-23 42-59 30 29 72-35 15-89 16 84 14-50 13 80 46 12 53-36 57 26 17-92 21 86 55-16 12-90 18-61 16 62 13 94 63 12 15-59 12 78 81-43v233H0Z"/>
+ <path fill="url(#arches)" d="M0 360H1000V480H0Z" transform="translate(0 -35)"/>
+ <path d="M0 324H1000" stroke="#120f19" stroke-width="9"/>
+ <path fill="url(#haze)" d="M0 230H1000V480H0Z"/>
+</svg>

@@ -1,0 +1,33 @@
+{
+  "trackedMinuteXP": 1,
+  "dueReviewXP": 1,
+  "goalXP": 15,
+  "dailyFullXP": 180,
+  "dailyExtraRate": 0.25,
+  "levelFactor": 50,
+  "activeMinutes": 45,
+  "retryDays": 14,
+  "hungerDays": 3,
+  "simple": [
+    {"name":"Başlangıç","xp":0},
+    {"name":"Bronz","xp":500},
+    {"name":"Gümüş","xp":2500},
+    {"name":"Altın","xp":8000},
+    {"name":"Platin","xp":20000},
+    {"name":"Elmas","xp":40000},
+    {"name":"Usta","xp":60000},
+    {"name":"Büyük Usta","xp":85000},
+    {"name":"Hükümdar","xp":115000},
+    {"name":"Göksel","xp":150000},
+    {"name":"Ölümsüz","xp":200000}
+  ],
+  "ghoul": [
+    {"grade":"D","name":"Av","xp":0,"days":0,"animation":3000},
+    {"grade":"C","name":"Gölge","xp":3000,"days":21,"animation":3200},
+    {"grade":"B","name":"Avcı","xp":12000,"days":90,"animation":3700,"exam":{"days":14,"hits":11,"minutes":60}},
+    {"grade":"A","name":"Yırtıcı","xp":35000,"days":200,"animation":4200,"exam":{"days":30,"hits":26,"minutes":90}},
+    {"grade":"S","name":"Kâbus","xp":80000,"days":400,"animation":4900,"exam":{"days":60,"hits":52,"minutes":120}},
+    {"grade":"SS","name":"Felaket","xp":160000,"days":750,"animation":5400,"exam":{"days":90,"hits":80,"minutes":120}},
+    {"grade":"SSS","name":"Adsız","xp":300000,"days":1300,"animation":6000,"exam":{"days":120,"hits":110,"minutes":150}}
+  ]
+}
