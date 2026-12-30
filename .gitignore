@@ -1,5 +1,6 @@
-/dist/
-/test-library/
+/Windows/dist/
+/Linux/dist/
+/src/test-library/
 *.exe
 *.syso
 *.zip
