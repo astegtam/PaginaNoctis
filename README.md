@@ -2,6 +2,12 @@
 
 Pagina Noctis is a Windows and Linux desktop reader for language learners. Keep a sentence from a book or a video, check its meaning and practise it later without retyping the original.
 
+## Download
+
+- [Windows x64 (.exe)](https://github.com/astegtam/PaginaNoctis/releases/download/windows/PaginaNoctis.exe)
+- [Linux x64 (.tar.gz)](https://github.com/astegtam/PaginaNoctis/releases/download/linux/PaginaNoctis-linux-x64.tar.gz)
+- [Release notes and checksums](https://github.com/astegtam/PaginaNoctis/releases)
+
 ## Getting started
 
 For the portable **Linux x64** build, see [Linux setup, privacy and limitations](LINUX.md). Run `bash build-linux.sh` to build it from source.
